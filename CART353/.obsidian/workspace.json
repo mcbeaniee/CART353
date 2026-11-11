@@ -11,10 +11,14 @@
             "id": "d3b40dd795cef52a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Week 9 (November 11).md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Week 9 (November 11)"
             }
           }
         ]
@@ -183,6 +187,7 @@
   },
   "active": "d3b40dd795cef52a",
   "lastOpenFiles": [
+    "Pasted image 20261110192527.png",
     "Week 9 (November 11).md",
     "Week 8 (November 4).md",
     "Week 7 (October 28).md",
