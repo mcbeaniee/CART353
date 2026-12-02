@@ -1,8 +1,15 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+
 public class ModularPiece : MonoBehaviour
 {
+    private void OnDrawGizmosSelected()
+    {
+    Gizmos.color = Color.yellow;
+    Gizmos.matrix = transform.localToWorldMatrix;
+    Gizmos.DrawWireCube(localBounds.center, localBounds.size);
+    }
     public SocketType entrySocketType = SocketType.Doorway;
     public Transform entryPoint;
     public List<RoomSocket> exitSockets = new List<RoomSocket>();
@@ -19,3 +26,4 @@ public class ModularPiece : MonoBehaviour
         return scaledSize * 0.5f;
     }
 }
+
