@@ -20,8 +20,51 @@
               "icon": "lucide-file",
               "title": "Week 9 (November 11)"
             }
+          },
+          {
+            "id": "cc797d6e9082fc18",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Week 10 (November 18th).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Week 10 (November 18th)"
+            }
+          },
+          {
+            "id": "5f1244983bbc678c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Week 11 (November 25th).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Week 11 (November 25th)"
+            }
+          },
+          {
+            "id": "c6ff00c89ab472bb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Week 12 (December 2nd).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Week 12 (December 2nd)"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -185,15 +228,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "d3b40dd795cef52a",
+  "active": "c6ff00c89ab472bb",
   "lastOpenFiles": [
-    "Pasted image 20261110192527.png",
-    "Week 9 (November 11).md",
-    "Week 8 (November 4).md",
-    "Week 7 (October 28).md",
-    "Week 6 (October 21).md",
-    "Week 5 (October 7).md",
+    "Pasted image 20261202063250.png",
+    "Week 11 (November 25th).md",
+    "Week 12 (December 2nd).md",
     "Week 4 (September 30).md",
+    "Week 6 (October 21).md",
+    "Week 8 (November 4).md",
+    "Week 10 (November 18th).md",
+    "Week 9 (November 11).md",
+    "Pasted image 20261110192527.png",
+    "Week 7 (October 28).md",
+    "Week 5 (October 7).md",
     "Week 3 (September 23).md",
     "Week 2 (September 16).md",
     "Pasted image 20261107203204.png",

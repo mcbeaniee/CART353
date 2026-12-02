@@ -1,0 +1,2 @@
+Ian Cheng and the Bibites
+I was massively interested in Ian Chengs work and complex simulations as it was one of the topics I actually proposed during the first week of this class. Ian cheng's work is fascinating to me and although we had gone over the bibites in the beginning of this course, much of the knowledge I had gathered from weeks before helped me understand deeper how systems like these might actually work. 
